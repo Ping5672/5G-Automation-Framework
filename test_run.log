@@ -1,0 +1,12 @@
+2026-04-17 15:55:33,873 - 5G_Test - INFO - Building connection with AMF
+2026-04-17 15:55:33,875 - 5G_Test - INFO - Start to execute UE registration test case
+2026-04-17 15:55:33,879 - 5G_Test - INFO - Registration success ! received 200 OK
+2026-04-17 15:55:33,880 - 5G_Test - INFO - Testing complete, Close connection
+2026-04-17 15:55:33,882 - 5G_Test - INFO - Building connection with AMF
+2026-04-17 15:55:33,884 - 5G_Test - INFO - Start to execute UE registration test case
+2026-04-17 15:55:33,886 - 5G_Test - INFO - Registration success ! received 200 OK
+2026-04-17 15:55:33,888 - 5G_Test - INFO - Testing complete, Close connection
+2026-04-17 15:55:33,889 - 5G_Test - INFO - Building connection with AMF
+2026-04-17 15:55:33,890 - 5G_Test - INFO - Start to execute UE registration test case
+2026-04-17 15:55:33,902 - 5G_Test - INFO - Registration success ! received 200 OK
+2026-04-17 15:55:33,903 - 5G_Test - INFO - Testing complete, Close connection

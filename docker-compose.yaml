@@ -1,0 +1,17 @@
+services:
+  mongodb:
+    image: bitnami/mongodb:latest # Bitnami 的映像檔非常穩定，不需要登入
+    container_name: mongodb
+    ports:
+      - "27017:27017"
+
+  # 我們用一個輕量級的 Linux 映像檔來模擬 AMF 服務
+  # 這樣你才能練習用 Python 去連線
+  amf_simulator:
+    image: python:3.9-slim
+    container_name: amf-simulator
+    command: python -m http.server 38412 # 模擬 AMF 在 38412 埠口啟動服務
+    ports:
+      - "38412:38412"
+    depends_on:
+      - mongodb
